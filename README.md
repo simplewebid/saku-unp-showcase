@@ -1,29 +1,45 @@
 # SAKU UNP
 
-`Personal finance · local storage`
+`Personal Finance · Offline Storage · Android`
 
-SAKU UNP keeps income, expenses and budgets on the device. Its reports offer a visual way to review transactions without a remote account or database.
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/simplewebid/saku-unp-showcase/releases/latest)
 
-**Technology:** Flutter · Dart · Provider · SharedPreferences · fl_chart
+SAKU UNP is a personal finance application designed to help students manage income, expenses, and budgets directly on their devices without requiring an online account or remote database.
 
-## What you can do
+## Features
 
-- Record income and expenses in a transaction ledger.
-- Set budgets and review them alongside recorded spending.
-- Read financial reports as bar and pie charts.
+- Income and expense tracking.
+- Personal budget management.
+- Financial reports with bar and pie charts.
+- Offline data storage.
 
-## How it fits together
+## Technology Stack
 
-The transaction screens work with a Provider-managed state layer. Storage services persist transaction and budget records in SharedPreferences. Report views read the saved data and use fl_chart to draw the charts.
+- Flutter
+- Dart
+- Provider
+- SharedPreferences
+- fl_chart
 
-## Development status
+## Application Architecture
 
-Documented application version: **1.0.0+1**. The showcase contains no financial records and is not a downloadable release.
+The transaction screens use Provider for state management. Transaction and budget records are stored locally using SharedPreferences, while financial reports are visualized using fl_chart.
+
+## Download
+
+**Version:** 1.0.0+1  
+**Platform:** Android
+
+Download the APK from the [GitHub Releases](https://github.com/simplewebid/saku-unp-showcase/releases/latest) page.
 
 ## Screenshots
-<img width="1782" height="507" alt="image" src="https://github.com/user-attachments/assets/b0c79d43-81f7-4cc8-b985-e46fdf89f174" />
 
+<img width="1782" height="507" alt="SAKU UNP Application Preview" src="https://github.com/user-attachments/assets/b0c79d43-81f7-4cc8-b985-e46fdf89f174" />
+
+## Repository Information
+
+This repository serves as a project showcase, application documentation, and distribution channel. The application source code is privately maintained.
 
 ---
 
-Developed by [Afriansyah](https://github.com/simplewebid). The application source is privately maintained; this repository contains portfolio documentation only.
+Developed by [Afriansyah](https://github.com/simplewebid).
