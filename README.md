@@ -21,8 +21,8 @@ The transaction screens work with a Provider-managed state layer. Storage servic
 Documented application version: **1.0.0+1**. The showcase contains no financial records and is not a downloadable release.
 
 ## Screenshots
+<img width="1782" height="507" alt="image" src="https://github.com/user-attachments/assets/b0c79d43-81f7-4cc8-b985-e46fdf89f174" />
 
-No screenshots have been cleared for public display.
 
 ---
 
